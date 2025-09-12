@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Speed Detector</title>
+</head>
+<body>
+    <h1>Speed Detector</h1>
+    <input type="number" id="speed" placeholder="Enter your speed">
+    <button onclick="detectSpeed()">Check</button>
+    <p id="result"></p>
+
+    <script>
+        function detectSpeed() {
+            let speed = document.getElementById('speed').value;
+            const speedLimit = 70;
+            const kmperDemeritPoint = 5;
+            let message;
+
+            if (speed < speedLimit + kmperDemerit)
+
+            if (speed <= 70) {
+                message = 'ok';
+            }
+
+            else {
+                const points = Math.floor((speed - speedLimit) / kmperDemeritPoint);
+                if(points >= 12) {
+                    result = 'License suspended';
+                }
+                
+                else {
+                    result = 'Points:(points)';
+                }
+            }   
+
+            document.getElementById('resuls').innerText = message;
+
+
+        }
+    </script>
+</body>
